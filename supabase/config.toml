@@ -1,0 +1,4 @@
+project_id = "glefgxfwkoiczctkmjud"
+
+[functions.analyze-xray]
+verify_jwt = true
